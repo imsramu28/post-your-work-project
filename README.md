@@ -11,7 +11,7 @@ A Python console application for exploring bikeshare usage statistics in Chicago
 
 > Note: The CSV dataset files are not included in this repository by default. Download them from the original data source or the Udacity bikeshare project resources and place them in the project folder.
 
-## Requirements
+## Requirements of python
 
 - Python 3.8 or higher
 - `pandas`
@@ -46,7 +46,19 @@ The program will then calculate and display:
 
 ## Project Status
 
-This repository contains the starter template for the Udacity Bikeshare project. The `bikeshare.py` script includes the main analysis functions and requires implementation of input validation and data processing logic.
+This repository currently holds a starter implementation of the Udacity Bikeshare project.
+
+- `bikeshare.py` defines the data analysis function structure but has placeholder sections that still need to be completed.
+- The application flow is in place, including the main loop and user prompt structure.
+- Required dataset files are expected to be present in the working directory but are not included in the repository.
+- The current script does not yet perform actual data loading, filtering, or display of calculated results.
+
+Next steps for this project:
+
+1. implement the missing logic inside `get_filters`, `load_data`, and the analysis functions
+2. validate user input and handle invalid city/month/day entries
+3. ensure the program can read CSV files and apply month/day filters correctly
+4. add a raw data preview option or more detailed output formatting
 
 ## Contribution
 
