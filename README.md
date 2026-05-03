@@ -11,7 +11,7 @@ A Python console application for exploring bikeshare usage statistics in Chicago
 
 > Note: The CSV dataset files are not included in this repository by default. Download them from the original data source or the Udacity bikeshare project resources and place them in the project folder.
 
-## Requirements of python
+## Requirements of python as below
 
 - Python 3.8 or higher
 - `pandas`
