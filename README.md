@@ -2,7 +2,7 @@
 
 A Python console application for exploring bikeshare usage statistics in Chicago, New York City, and Washington. The project prompts the user to choose a city, month, and day, then displays travel time, station, trip duration, and user demographic statistics.
 
-## Project Files
+## Project Files as below
 
 - `bikeshare.py` — main application script
 - `chicago.csv` — Chicago bikeshare dataset (expected)
